@@ -1,1 +1,2 @@
-Welcome to the smart-table-improved wiki!
+#### [1. sti-table Directive](sti-table)
+#### [2. sti-pagination Directive](sti-pagination)
